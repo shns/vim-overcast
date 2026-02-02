@@ -1,0 +1,38 @@
+function! overcast#palette()
+  return {
+        \ 'none'       : { 'rgb': 'NONE'   , 'cterm': 'NONE' },
+        \ 'gray050'    : { 'rgb': '#E0E5ED', 'cterm': '254'  },
+        \ 'gray100'    : { 'rgb': '#D7DBE3', 'cterm': '253'  },
+        \ 'gray200'    : { 'rgb': '#C5CBD7', 'cterm': '251'  },
+        \ 'gray300'    : { 'rgb': '#BDC1CE', 'cterm': '  7'  },
+        \ 'gray400'    : { 'rgb': '#B0B3C0', 'cterm': '249'  },
+        \ 'gray500'    : { 'rgb': '#A2A1AA', 'cterm': '247'  },
+        \ 'gray600'    : { 'rgb': '#908E9A', 'cterm': '246'  },
+        \ 'gray700'    : { 'rgb': '#767581', 'cterm': '243'  },
+        \ 'gray800'    : { 'rgb': '#666272', 'cterm': '241'  },
+        \ 'gray900'    : { 'rgb': '#454152', 'cterm': '238'  },
+        \ 'darkblack'  : { 'rgb': '#454152', 'cterm': '  0'  },
+        \ 'darkred'    : { 'rgb': '#7C2300', 'cterm': '  1'  },
+        \ 'darkgreen'  : { 'rgb': '#557C2A', 'cterm': '  2'  },
+        \ 'darkyellow' : { 'rgb': '#777208', 'cterm': '  3'  },
+        \ 'darkblue'   : { 'rgb': '#164A84', 'cterm': '  4'  },
+        \ 'darkpurple' : { 'rgb': '#533F66', 'cterm': '  5'  },
+        \ 'darkcyan'   : { 'rgb': '#3F637F', 'cterm': '  6'  },
+        \ 'darkwhite'  : { 'rgb': '#D7DBE3', 'cterm': '  7'  },
+        \ 'lightblack' : { 'rgb': '#666272', 'cterm': '  8'  },
+        \ 'lightred'   : { 'rgb': '#FF4C00', 'cterm': '  9'  },
+        \ 'lightgreen' : { 'rgb': '#ADFF56', 'cterm': ' 10'  },
+        \ 'lightyellow': { 'rgb': '#F0E60F', 'cterm': ' 11'  },
+        \ 'lightblue'  : { 'rgb': '#2372CC', 'cterm': ' 12'  },
+        \ 'lightpurple': { 'rgb': '#A87ECC', 'cterm': ' 13'  },
+        \ 'lightcyan'  : { 'rgb': '#598AB2', 'cterm': ' 14'  },
+        \ 'lightwhite' : { 'rgb': '#D7DBE3', 'cterm': ' 15'  },
+        \ 'white'      : { 'rgb': '#FFFFFF', 'cterm': ' 15'  },
+        \ 'diffadd'    : { 'rgb': '#DAFBE1', 'cterm': '194'  },
+        \ 'diffdelete' : { 'rgb': '#FFEBE9', 'cterm': '224'  },
+        \ 'diffchange' : { 'rgb': '#E0E0FF', 'cterm': '189'  },
+        \ 'difftext'   : { 'rgb': '#B3B3CC', 'cterm': '146'  },
+        \ }
+endfunction
+
+" vim: expandtab: ts=2: sw=2: sts=2 :
